@@ -8,6 +8,8 @@
 * Dads/Former Athlete
 * Young to Middle-Age Men
 
-# Primary Function and purpose
-* Betting system to wager on wins & loses in a single game.
-* 
+# Primary Functions to Present
+* Betting system to wager on wins, draws, & losses in a game.
+* Users who visit the website will be able to view game threads.
+* Offer incentives to users to participate in online activities.
+
