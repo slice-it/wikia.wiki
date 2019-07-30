@@ -23,13 +23,14 @@ Creating a community for sports enthusiasts to connect and interact through an i
 
 ## Primary Functions to Present
 * Game Mechanics
- * Betting, Leaderboards
+* * Betting, Leaderboards
 * Game Thread
- * Info about the game via API
+* * Info about the game via API
 * User Profile
 * Game Theory
- * Win (2-1) Tie (8-1)
- *
+* * Win (2-1) Tie (8-1)
+* * Multipliers
+
 
 ## Secondary
 * Comment Section in the Game Thread
