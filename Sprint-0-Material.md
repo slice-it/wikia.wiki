@@ -37,7 +37,6 @@ Creating a community for sports enthusiasts to connect and interact through an i
 * Game Theory
 * * Win (2-1) Tie (8-1)
 * * Multipliers
-![multiplier image](multiplier.png)
 
 # Secondary
 * Comment Section in the Game Thread
