@@ -1,5 +1,12 @@
 # Sprint 0
 
+# Brainstorming
+
+What could it be about?
+- Gamification (betting on teams)
+- One league to start... More to come... 
+- Basketball NBA, Football NFL
+
 ## The Mission Statement
 Creating a community for sports enthusiasts to connect and interact through an incentivized gaming experience.   
 
