@@ -1,4 +1,4 @@
-Color Palette:
+# Color Palette:
 * Off-White
 * Yellow
 * Red
